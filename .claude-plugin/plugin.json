@@ -1,1 +1,21 @@
-{"author":{"name":"kywood","url":"https://github.com/kywood"},"description":"Diagnose UI design defects in screenshots or UI code, rank them by severity, and fix them in code.","homepage":"https://github.com/kywood/ui-doctor","keywords":["ui","design","ux","accessibility","review","polish"],"license":"MIT","name":"ui-doctor","repository":"https://github.com/kywood/ui-doctor","version":"0.1.0"}
+{
+  "author": {
+    "name": "kywood",
+    "url": "https://github.com/kywood"
+  },
+  "description": "Diagnose UI design defects in screenshots or UI code, rank them by severity, and fix them in code.",
+  "homepage": "https://github.com/kywood/ui-doctor",
+  "keywords": [
+    "ui",
+    "design",
+    "ux",
+    "accessibility",
+    "review",
+    "polish"
+  ],
+  "license": "MIT",
+  "name": "ui-doctor",
+  "repository": "https://github.com/kywood/ui-doctor",
+  "version": "0.1.0",
+  "icon": "./.claude-plugin/icon.png"
+}
