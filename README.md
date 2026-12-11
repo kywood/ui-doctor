@@ -9,8 +9,7 @@ code and shows you the before/after.
 
 Not design opinions. Diagnosis, ranked by impact, with the patch applied.
 
-<!-- TODO: replace with a real before/after GIF. This is the star magnet. -->
-<!-- ![before/after](docs/demo.gif) -->
+![ui-doctor before/after demo](docs/demo.svg)
 
 ## Install
 
