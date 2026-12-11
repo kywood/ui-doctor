@@ -1,0 +1,1 @@
+{"name":"ui-doctor","owner":{"name":"kywood","url":"https://github.com/kywood"},"plugins":[{"description":"Diagnose UI design defects in screenshots or UI code, rank them by severity, and fix them in code.","keywords":["ui","design","ux","accessibility","review","polish"],"license":"MIT","name":"ui-doctor","source":"./","version":"0.1.0"}]}

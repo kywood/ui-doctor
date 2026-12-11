@@ -13,7 +13,14 @@ Not design opinions. Diagnosis, ranked by impact, with the patch applied.
 
 ## Install
 
-Copy the skill into your project (or your user skills directory):
+As a Claude Code plugin:
+
+```
+/plugin marketplace add kywood/ui-doctor
+/plugin install ui-doctor@ui-doctor
+```
+
+Or copy the skill manually into your project (or your user skills directory):
 
 ```bash
 # project-level
