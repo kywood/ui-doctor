@@ -17,5 +17,10 @@
   "name": "ui-doctor",
   "repository": "https://github.com/kywood/ui-doctor",
   "version": "0.1.0",
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "UI Doctor",
+  "privacyPolicyUrl": "https://github.com/kywood/ui-doctor#readme",
+  "supportUrl": "https://github.com/kywood/ui-doctor/issues",
+  "documentationUrl": "https://github.com/kywood/ui-doctor#readme",
+  "termsOfServiceUrl": "https://github.com/kywood/ui-doctor/blob/main/LICENSE"
 }
